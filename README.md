@@ -58,10 +58,9 @@ Currently seeking **full-time Full-Stack Developer opportunities** for 2027.
 
 ### 2027 Focus
 
-<!-- Replace these 2–3 placeholders with what you're actively learning or building in 2027 -->
-- `[Focus 1 — e.g., topic or architecture you're deepening]`
-- `[Focus 2 — e.g., product or open-source project you're building]`
-- `[Focus 3 — e.g., engineering skill or tooling you're adopting]`
+- Deepening full-stack architecture with **Next.js**, **TypeScript**, and **MongoDB**.
+- Building scalable **REST APIs** and backend microservices for production web apps.
+- Shipping fast, maintainable UIs with **React** and **Tailwind CSS** while seeking full-time engineering roles.
 
 ---
 
