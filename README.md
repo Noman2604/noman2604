@@ -42,7 +42,6 @@ Currently seeking **full-time Full-Stack Developer opportunities** for 2027.
 | **AptiCore** | Aptitude test platform for structured practice and assessment. | [Code](https://github.com/Noman2604/AptiCore) |
 | **portfolio3d** | Interactive 3D developer portfolio showcasing projects and skills. | [Live Demo](https://nomanpatel.vercel.app) · [Code](https://github.com/Noman2604/portfolio3d) |
 | **Chatbot-Nova** | AI conversational assistant web application. | [Code](https://github.com/Noman2604/Chatbot-Nova) |
-| **expence-tracer** | Expense tracking and personal financial management app. | [Code](https://github.com/Noman2604/expence-tracer) |
 
 ---
 
